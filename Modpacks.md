@@ -1,0 +1,1 @@
+To install modpacks, go to your DOODK folder in the root of your Monkey Doo build, then go to the modpacks folder, then drag it in.
